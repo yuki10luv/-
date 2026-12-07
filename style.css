@@ -1,4 +1,3 @@
-
 @charset "utf-8";
 
 *,
@@ -19,14 +18,8 @@ a {
     text-decoration: none;
 }
 
-html,
 body {
-    width: 100%;
-    overflow-x: hidden;
-}
-
-body {
-    font-family: "Jost", sans-serif;
+    font-family: "Jost";
     font-size: 16px;
     color: #4f91a8;
     background-color: #f5f0e6;
@@ -38,14 +31,12 @@ img {
     vertical-align: bottom;
 }
 
-/* =========================
-   HEADER
-========================= */
-
+/* HEADER */
 .header {
     height: 110px;
-    margin: 20px auto 0;
+    margin: 0 auto;
     padding: 0 40px;
+    margin-top: 20px;
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -74,17 +65,18 @@ img {
     white-space: nowrap;
 }
 
-/* =========================
-   MAIN VISUAL
-========================= */
+html,body {
+    width: 100%;
+    overflow-x: hidden;
+}
 
+/* MAIN */
 .first-view {
     height: calc(100vh - 110px);
     position: relative;
     display: flex;
     align-items: center;
     margin-top: 20px;
-    overflow: hidden;
 }
 
 .first-view-text {
@@ -98,90 +90,56 @@ img {
     color: #f5f0e6;
 }
 
-/* メイン画像1 */
-
 .first-view-a {
     position: absolute;
     inset: 0;
-    background-image: url("main1.png");
+    background-image: url(../images/main1.png);
     background-repeat: no-repeat;
     background-position: center center;
     background-size: cover;
     animation: fade1 20s infinite;
 }
 
-/* メイン画像2 */
-
 .first-view-b {
     position: absolute;
     inset: 0;
-    background-image: url("main2.png");
+    background-image: url(../images/main2.png);
     background-repeat: no-repeat;
     background-position: center center;
     background-size: cover;
     animation: fade2 20s infinite;
 }
 
-/* メイン画像3 */
-
 .first-view-c {
     position: absolute;
     inset: 0;
-    background-image: url("main3.jpg");
+    background-image: url(../images/main3.jpg);
     background-repeat: no-repeat;
     background-position: center center;
     background-size: cover;
     animation: fade3 20s infinite;
 }
 
-/* 画像切り替えアニメーション */
-
 @keyframes fade1 {
-    0%, 28% {
-        opacity: 1;
-    }
-
-    38%, 90% {
-        opacity: 0;
-    }
-
-    100% {
-        opacity: 1;
-    }
+    0%, 28% { opacity: 1; }
+    38%, 90% { opacity: 0; }
+    100% { opacity: 1; }
 }
 
 @keyframes fade2 {
-    0%, 30% {
-        opacity: 0;
-    }
-
-    38%, 61% {
-        opacity: 1;
-    }
-
-    71%, 100% {
-        opacity: 0;
-    }
+    0%, 30% { opacity: 0; }
+    38%, 61% { opacity: 1; }
+    71%, 100% { opacity: 0; }
 }
 
 @keyframes fade3 {
-    0%, 61% {
-        opacity: 0;
-    }
-
-    71%, 90% {
-        opacity: 1;
-    }
-
-    100% {
-        opacity: 0;
-    }
+    0%, 61% { opacity: 0; }
+    71%, 90% { opacity: 1; }
+    100% { opacity: 0; }
 }
 
-/* =========================
-   COMMON SECTION
-========================= */
 
+/* 共通の横幅 */
 .about,
 .menu,
 .gallery {
@@ -190,8 +148,7 @@ img {
     padding: 80px 40px;
 }
 
-/* 見出し */
-
+/* h2の見出し */
 .about h2,
 .menu h2,
 .gallery h2 {
@@ -201,7 +158,6 @@ img {
 }
 
 /* 写真と文章 */
-
 .about-content,
 .menu-content,
 .gallery-content {
@@ -227,7 +183,6 @@ img {
 }
 
 /* キャッチコピー */
-
 .about-text h3,
 .menu-text h3,
 .gallery-text h3 {
@@ -237,8 +192,8 @@ img {
     margin-bottom: 25px;
 }
 
-/* 本文 */
 
+/* 本文 */
 .about-text p,
 .menu-text p,
 .gallery-text p {
@@ -246,10 +201,7 @@ img {
     line-height: 2.5;
 }
 
-/* =========================
-   MENU
-========================= */
-
+/* MENU */
 .menu-content {
     flex-direction: row-reverse;
 }
@@ -269,17 +221,15 @@ img {
     border-radius: 50px;
     letter-spacing: 2px;
     transition: 0.3s;
+
 }
 
 .link-button-menu .link-button:hover {
     background-color: #4f91a8;
-    color: #f5f0e6;
+    color: #f5f0e6
 }
 
-/* =========================
-   LINK BUTTON
-========================= */
-
+/* リンクボタン */
 .link-button-about,
 .link-button-gallery {
     width: 100%;
@@ -290,14 +240,11 @@ img {
     letter-spacing: 2px;
 }
 
-/* =========================
-   OPENING HOURS
-========================= */
-
+/* OPENING HOURS */
 .opening-hours {
     background-color: #b8e7e7;
     text-align: center;
-    padding: 35px 20px;
+    padding: 35px 20px ;
 }
 
 .opening-hours h2 {
@@ -322,10 +269,7 @@ img {
     margin-top: 25px;
 }
 
-/* =========================
-   FOOTER
-========================= */
-
+/* FOOTER */
 .footer {
     height: 170px;
     padding: 20px 40px;
@@ -362,14 +306,10 @@ img {
     width: 100%;
 }
 
-/* =========================
-   RESPONSIVE
-========================= */
-
+/* レスポンシブ */
 @media screen and (max-width: 800px) {
-
+    
     /* HEADER */
-
     .header {
         height: auto;
         min-height: 80px;
@@ -386,7 +326,7 @@ img {
     }
 
     .header .navi {
-        margin-right: 0;
+        margin-right: 0
     }
 
     .navi ul {
@@ -399,7 +339,6 @@ img {
     }
 
     /* MAIN IMAGE */
-
     .first-view {
         height: 65vh;
         min-height: 400px;
@@ -417,10 +356,9 @@ img {
         background-position: center center;
     }
 
-    /* COMMON SECTION */
-
+    /* 共通セッション */
     .about,
-    .menu,
+    .manu,
     .gallery {
         padding: 55px 20px;
     }
@@ -433,8 +371,7 @@ img {
         letter-spacing: 3px;
     }
 
-    /* PHOTO AND TEXT */
-
+    /* 写真と文章 */
     .about-content,
     .menu-content,
     .gallery-content {
@@ -447,13 +384,13 @@ img {
     .gallery-content img {
         width: 100%;
         height: 240px;
-    }
+    } 
 
     .about-text,
     .menu-text,
     .gallery-text {
         width: 100%;
-    }
+    } 
 
     .about-text h3,
     .menu-text h3,
@@ -469,8 +406,7 @@ img {
         line-height: 2.2;
     }
 
-    /* LINK BUTTON */
-
+    /* リンクボタン */
     .link-button-menu,
     .link-button-about,
     .link-button-gallery {
@@ -483,7 +419,6 @@ img {
     }
 
     /* OPENING HOURS */
-
     .opening-hours {
         padding: 30px 15px;
     }
@@ -501,7 +436,6 @@ img {
     }
 
     /* FOOTER */
-
     .footer {
         height: auto;
         padding: 35px 20px;
@@ -526,4 +460,5 @@ img {
     .snslogo {
         width: 25px;
     }
+
 }
